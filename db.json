@@ -1,0 +1,61 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Revisar requisitos del proyecto",
+      "completed": true,
+      "createdAt": "2025-08-20T15:00:00.000Z"
+    },
+    {
+      "id": "e221",
+      "title": "wfwfwe",
+      "completed": false,
+      "createdAt": "2025-08-29T11:58:29.808Z"
+    },
+    {
+      "id": "1be3",
+      "title": "Tarea 3",
+      "completed": true,
+      "createdAt": "2025-08-29T15:36:06.577Z",
+      "category": "trabajo",
+      "dueAt": "2025-08-30T15:41:00.000Z"
+    },
+    {
+      "id": "924f",
+      "title": "Tarea 4",
+      "completed": true,
+      "createdAt": "2025-08-29T15:48:56.187Z",
+      "category": "trabajo"
+    },
+    {
+      "id": "6e7f",
+      "title": "Hshsjajkaka",
+      "completed": true,
+      "createdAt": "2025-08-29T16:01:29.651Z",
+      "category": "todas"
+    },
+    {
+      "id": "506c",
+      "title": "Goal",
+      "completed": true,
+      "createdAt": "2025-08-29T16:17:36.973Z",
+      "category": "todas",
+      "dueAt": "2025-08-21T16:17:35.279Z"
+    },
+    {
+      "id": "ab58",
+      "title": "Prueba",
+      "completed": false,
+      "createdAt": "2025-08-29T16:49:08.335Z",
+      "category": "todas",
+      "dueAt": "2025-08-29T16:48:55.331Z"
+    },
+    {
+      "id": "75bb",
+      "title": "TOMAR AWA",
+      "completed": false,
+      "createdAt": "2025-08-29T18:36:26.573Z",
+      "category": "todas"
+    }
+  ]
+}
